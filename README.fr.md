@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=225f044e35ea0698bd709d2c95e495d46330245df5b09bf3551110a00d2af5bd -->
+<!-- phil-dev source-sha256=48c2e988bc4c34f71341ebd1e7da1e5214e25995435a3e8ad26e8ea1dae90e4a -->
 # phil/press-kit-bundle
 
 **Une trousse de presse pour une application Symfony : fiche, logos, photos, biographies et communiqués sous embargo, sur une page et dans une archive ZIP.**
@@ -80,7 +80,7 @@ $store->save(new PressKit('lantern', 'Lantern', published: true, facts: [new Fac
 ## Prérequis
 
 PHP 8.5 ou une version plus récente avec les extensions `zip` et `mbstring`, Symfony 8.2 ou une version plus récente,
-Doctrine DBAL 4.6, Twig 3 et `phil/media-bundle` 0.8.
+Doctrine DBAL 4.6, Twig 3 et `phil/media-bundle` 0.9.
 
 ## Contribuer
 

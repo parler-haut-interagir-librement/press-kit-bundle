@@ -6,6 +6,17 @@ All notable changes to `phil/press-kit-bundle` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.1.1-alpha - 2027-01-01
+
+### Changed
+
+- Refuses `phil/share-links` before 0.2, its security release, by a `conflict`.
+- Requires `phil/media-bundle` 0.9, whose storages tell a failure from a missing file.
+
+### Fixed
+
+- A press kit is no longer made without its files while the media storage fails: the failure is reported.
+
 ## 0.1.0-alpha - 2026-12-26
 
 ### Added

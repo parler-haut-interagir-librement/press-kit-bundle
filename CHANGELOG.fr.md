@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=3efea4cb6fa7c1ca1bce549450924f1a0917db26257e35442608fce9f8f313ea -->
+<!-- phil-dev source-sha256=00ddb6b93e96f9ed012a42ba53bc3f19c682270a0bc733289e2b1d74f7c3dbe0 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,18 @@
 Tous les changements notables de `phil/press-kit-bundle` seront consignés dans ce fichier.
 
 Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.1-alpha - 2027-01-01
+
+### Modifié
+
+- Refuse `phil/share-links` avant la 0.2, sa version de sécurité, par un `conflict`.
+- Demande `phil/media-bundle` 0.9, dont les stockages distinguent une panne d'un fichier absent.
+
+### Corrigé
+
+- Un dossier de presse n'est plus fait sans ses fichiers pendant une panne du stockage des médias : la panne est
+  signalée.
 
 ## 0.1.0-alpha - 2026-12-26
 
